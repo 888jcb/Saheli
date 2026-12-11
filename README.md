@@ -14,17 +14,7 @@ Built for **HackerRank SurTech** by **Team 19**.
 - **Check-ins:** thoughtful check-ins with your circle
 - **Location sharing:** share where you are with your circle
 
-## Screenshots
-
-<!-- Save your screenshots in a "screenshots" folder next to this README, using these file names. -->
-
-![Saheli home screen](screenshots/home.png)
-
-![Saheli trusted circle](screenshots/circle.png)
-
-![Saheli check-in and location sharing](screenshots/check-in.png)
-
-## Team 19
+## Team 19 : 
 
 - Kabita Ojha 
 - Deepanjan Sen
